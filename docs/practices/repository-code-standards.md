@@ -35,3 +35,27 @@ In general, big changes should not be made to high profile repos without prior d
 ## Proposing organization-wide use of a tool
 
 If the new tool is useful across the organisation please propose it in a new team-compass GitHub issue, outlining the advantages and disadvantages.
+
+## CONTRIBUTING.md
+
+A sample CONTRIBUTING.md to include on each of our repos, which can be used as a starting point.
+Maintainers can copy this into their repos.
+
+Each repo should contain a CONTRIBUTING.md, which should include the header:
+
+```markdown
+# Contributing
+
+Welcome! As part of the [Jupyter](https://jupyter.org) project, you can follow the [JupyterHub contributor guide](https://compass.hub.jupyter.org/contribute/) for contributing to JupyterHub.
+
+Make sure to also follow [Project Jupyter's Code of Conduct](https://jupyter.org/governance/conduct/code-of-conduct/) for a friendly and welcoming collaborative environment.
+
+Please make sure you've read the following before opening an issue/pull request:
+
+- **We have a template for pull requests, if you don't use the template your pull request may be closed without review.**
+- [Guidelines to getting a pull request merged](https://compass.hub.jupyter.org/contribute/guide/#guidelines-to-getting-a-pull-request-merged)
+- Before you consider using an LLM to generate contributions, read our [LLM contribution guidelines](https://compass.hub.jupyter.org/contribute/guide/#generative-ai-llm-contributions)
+```
+
+And MAY include below this common content repo-specific details or setup instructions or a link to setup/development documentation.
+Specific setup instructions may not be required for standard Python packages that do not require special setup.
