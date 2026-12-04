@@ -249,7 +249,7 @@ Learn how to install, configure, deploy and manage JupyterHub.
 
 - [Code of Conduct](https://jupyter.org/governance/conduct/code-of-conduct/): Understand our community standards.
 
-- [Project Roadmap](https://jupyterhub.readthedocs.io/en/stable/contributing/roadmap.html):We use the roadmap to develop a shared understanding of the project's vision and direction amongst the community of users, contributors, and maintainers. This is a great place to get a feel for what the maintainers are thinking about for the short, medium, and long term future of the project.
+- [Project Roadmap](https://github.com/orgs/jupyterhub/projects/5): We use the roadmap to develop a shared understanding of the project's vision and direction amongst the community of users, contributors, and maintainers. This is a great place to get a feel for what the maintainers are thinking about for the short, medium, and long term future of the project.
 
 - [Subsystems of JupyterHub](https://jupyterhub.readthedocs.io/en/stable/#subsystems)
 This page explains some of the design principles behind JupyterHub. Its a good place to understand why the team have made the decisions that they have along the way!
