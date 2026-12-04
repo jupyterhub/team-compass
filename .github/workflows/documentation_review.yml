@@ -12,6 +12,8 @@ jobs:
   create_issue:
     name: Create documentation review checklist reminder  
     runs-on: ubuntu-latest
+    # Don't run on forked repositories
+    if: github.event.repository.fork != true
 
     steps:
       - name: Checkout repository
