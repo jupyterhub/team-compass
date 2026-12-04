@@ -3,7 +3,7 @@
 Welcome to JupyterHub!
 
 This guide will help get you started as a contributor through a series of self-paced activities.
-By the end, you'll have a good understanding of the project,how to contribute, and how to engage with our community.
+By the end, you'll have a good understanding of the project, how to contribute, and how to engage with our community.
 
 JupyterHub is a multifaceted piece of infrastructure which can be used in many ways.
 It is used in academic institutions as a key piece of infrastructure 
@@ -30,7 +30,14 @@ JupyterHub also provides the foundation for the [mybinder.org](https://mybinder.
 - See how others are deploying JupyterHub in our [Gallery of Deployments](https://jupyterhub.readthedocs.io/en/stable/reference/gallery-jhub-deployments.html)
 - Have a read through of the case studies and see the many ways JupyterHub is enabling learning, science and creativity globally.
 
-## Step 3: Set Up Your Environment and/ or deploy your first JupyterHub
+## Step 3: Set Up Your Environment and/or deploy your first JupyterHub
+
+```{note}
+If you haven't deployed JupyterHub and would like to try it out to learn more about how it works, there are a few ways to do it.
+If you are interested in contributing a specific change to a specific repository, follow that repo's specific contributing/development installation documentation.
+If you already have a deployment you are working with, skip this section unless you are interested in learning about different ways to deploy JupyterHub.
+```
+
 The first thing you should do is to determine what *type* of JupyterHub deployment will eventually meet your requirements:
 
 - [The Littlest Jupyterhub](https://tljh.jupyter.org/en/latest/index.html) is useful in a small-scale setting, with few users and running on bare metal or a VM. For instance, in a small research setting with a few collaborators. It is not appropriate for larger (multiple tens or more users), long running and scalable deployments.
@@ -269,4 +276,3 @@ You're awesome. 👋🏻😊🦄
 [markdown]: https://daringfireball.net/projects/markdown
 [rick_roll]: https://www.youtube.com/watch?v=dQw4w9WgXcQ
 [writing_formatting_github]: https://help.github.com/articles/getting-started-with-writing-and-formatting-on-github
-
